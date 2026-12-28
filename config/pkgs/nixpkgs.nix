@@ -61,6 +61,7 @@
         pix
         rawtherapee
         krita
+        wonderdraft
         vlc
         # davinci-resolve
 
